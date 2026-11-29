@@ -10,5 +10,6 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "enable_nanoda": true
+  "enable_nanoda": true,
+  "definition_names": []
 }
